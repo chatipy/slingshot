@@ -1,19 +1,10 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Slingshot Bird Rescue (Android)
 
-# Run and deploy your AI Studio app
+Native Android edition of **Slingshot Bird Rescue — Night Forest Edition**, built with Kotlin, Jetpack Compose, and Material 3.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1orI31gDsS5xT0QngwuSFjirxHBpL4nwx
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+## Features
+- **3D Slingshot Physics**: Drag-and-release slingshot with trajectory dots, elastic rubber bands, recoil, wall bounces, and hexagonal grid snapping.
+- **Bird Rescue Mechanics**: Match 3+ birds of the same species (Cardinal, Blue Jay, Parrot, Canary, Martin, Oriole) to free them and drop disconnected clusters for 1.5x bonus points.
+- **Progressive Challenges**: Rising level patterns, unmatchable Stones (Level 4+), explosive Bombs (Level 6+), and Wave countdowns that shift the board downward.
+- **Night Forest Atmosphere**: Parallax night hills & trees, glowing fireflies, feather particle bursts, flapping rescued birds, and native procedural sound effects & forest ambience.
+- **Persistent Best Score**: High score and audio preference saved locally with Jetpack DataStore.

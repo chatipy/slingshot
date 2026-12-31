@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Slingshot</string>
+    <string name="game_title">Slingshot Bird Rescue</string>
+    <string name="game_subtitle">Night Forest Edition</string>
+    <string name="start_mission">START MISSION</string>
+    <string name="best_score_label">Best Score</string>
+    <string name="score_label">Score</string>
+    <string name="best_label">Best</string>
+    <string name="wave_label">Wave</string>
+    <string name="level_label">Lvl</string>
+    <string name="switch_magic_ammo">Switch Magic Ammo</string>
+    <string name="launch_crystal">Drag &amp; Release Crystal</string>
+    <string name="flight_clear_title">FLIGHT CLEAR!</string>
+    <string name="flight_clear_desc">Rescue mission successful. Moving to next forest sector.</string>
+    <string name="continue_action">CONTINUE</string>
+    <string name="rescue_failed_title">RESCUE FAILED</string>
+    <string name="rescue_failed_desc">The birds reached the forest edge. Re-group and try again.</string>
+    <string name="retry_mission">RETRY MISSION</string>
+    <string name="feat_precision_title">Precision</string>
+    <string name="feat_precision_desc">Physics-based slingshot mechanics.</string>
+    <string name="feat_stones_title">Stones</string>
+    <string name="feat_stones_desc">Unmatchable blockers at higher levels.</string>
+    <string name="feat_bombs_title">Bombs</string>
+    <string name="feat_bombs_desc">Special crystals for mass rescues.</string>
+    <string name="feat_waves_title">Waves</string>
+    <string name="feat_waves_desc">Rising difficulty patterns to overcome.</string>
+    <string name="cd_toggle_sound">Toggle sound effects and forest ambience</string>
+    <string name="cd_back_home">Return to title screen</string>
+    <string name="cd_select_ammo">Select %1$s crystal ammo</string>
+</resources>
